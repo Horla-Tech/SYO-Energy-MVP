@@ -1,4 +1,5 @@
 import type { AppProps } from 'next/app';
+import { Analytics } from '@vercel/analytics/next';
 import '../styles/globals.css';
 import { Analytics } from '@vercel/analytics/next';
 
